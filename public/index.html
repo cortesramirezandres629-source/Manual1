@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Lector PDF IA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<h1>📚 Lector PDF con Ollama</h1>
+
+
+<h3>Subir Manual PDF</h3>
+
+<input type="file" id="pdf">
+
+<button onclick="subirPDF()">
+Aprender PDF
+</button>
+
+
+<hr>
+
+
+<h3>Pregunta al documento</h3>
+
+<input id="pregunta" placeholder="Escribe tu pregunta">
+
+<button onclick="preguntar()">
+Enviar
+</button>
+
+
+<h3>Respuesta:</h3>
+
+<div id="respuesta"></div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
